@@ -90,6 +90,15 @@
     "short_description": "Turn an incomplete task description into a clear, reusable prompt."
   },
   {
+    "title": "Turn a Finished Project Into a Reusable Workflow",
+    "type": "prompts",
+    "path": "prompts/turn-a-finished-project-into-a-reusable-workflow.md",
+    "function": "Documentation",
+    "purpose": "Turn a completed project into a reusable prompt, template, playbook, or skill that captures the decisions and checks that made it work.",
+    "status": "New",
+    "short_description": "Turn a completed project into a reusable prompt, template, playbook, or skill that captures the decisions and checks that made it work."
+  },
+  {
     "title": "Rewrite employee learning communications",
     "type": "prompts",
     "path": "prompts/rewrite-employee-learning-communications.md",

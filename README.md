@@ -4,7 +4,7 @@ Practical workplace prompts, skills, workflows, and training resources by Travis
 
 | Collection | Resources | Use it for |
 | --- | ---: | --- |
-| [Prompts](prompts/README.md) | 71 | A focused task with a copy-ready prompt, input guide, example, and checks |
+| [Prompts](prompts/README.md) | 72 | A focused task with a copy-ready prompt, input guide, example, and checks |
 | [Skills](skills/README.md) | 46 | Reusable processes in readable `SKILL.md` folders |
 | [Workflows](workflows/README.md) | 7 | A sequence from intake through review and follow-through |
 | [Training resources](resources/README.md) | 7 | Adaptable checklists, worksheets, blueprints, and prompt packs |
@@ -62,6 +62,7 @@ Browse every entry below, or open a collection README for its focused list.
 | [Turn a UI visual into a component specification](prompts/turn-a-ui-visual-into-a-component-specification.md) | Convert a UI visual into a developer-ready component specification for a selected tech stack. |
 | [Explain a workplace concept with an accurate analogy](prompts/explain-a-workplace-concept-with-an-accurate-analogy.md) | Make a complex work concept understandable without distorting it. |
 | [Turn a rough request into a clear prompt](prompts/turn-a-rough-request-into-a-clear-prompt.md) | Turn an incomplete task description into a clear, reusable prompt. |
+| [Turn a Finished Project Into a Reusable Workflow](prompts/turn-a-finished-project-into-a-reusable-workflow.md) | Turn a completed project into a reusable prompt, template, playbook, or skill that captures the decisions and checks that made it work. |
 | [Rewrite employee learning communications](prompts/rewrite-employee-learning-communications.md) | Clarify employee training directions and communications while preserving requirements. |
 | [Pressure-test a workplace idea or decision](prompts/pressure-test-a-workplace-idea-or-decision.md) | Test the assumptions, evidence, tradeoffs, and opposing arguments behind a workplace idea or decision. |
 | [Pressure-test a training initiative](prompts/pressure-test-a-training-initiative.md) | Challenge assumptions and implementation conditions before investing in workplace learning. |
