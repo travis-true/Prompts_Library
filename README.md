@@ -2,6 +2,8 @@
 
 Practical workplace prompts, skills, workflows, and training resources by Travis True.
 
+**[Browse the Practical AI at Work Prompts Library website](https://travis-true.github.io/Prompts_Library/)** — Search by keyword, platform, resource type and workplace topic.
+
 | Collection | Resources | Use it for |
 | --- | ---: | --- |
 | [Prompts](prompts/README.md) | 75 | A focused task with a copy-ready prompt, input guide, example, and checks |

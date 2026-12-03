@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {search,options,readState,writeState} from './search.mjs';
+const sample=[{title:'Excel café',description:'Build a spreadsheet',type:'Prompt',platforms:['Microsoft Copilot'],topics:['Data'],content:'Nested formula',added:'2025-01-01',updated:'2025-04-01'},{title:'Meeting recap',description:'Summarize a meeting',type:'Workflow',platforms:['ChatGPT'],topics:['Writing'],content:'Extract actions',added:'2025-02-01',updated:'2025-03-01'}],base=readState('');
+test('full content and multiword accent-insensitive search',()=>{assert.deepEqual(search(sample,{...base,q:'cafe formula'}),[sample[0]]);assert.deepEqual(search(sample,{...base,q:'actions'}),[sample[1]]);assert.equal(search(sample,{...base,q:'absent'}).length,0)});
+test('combined facets and reset',()=>{assert.deepEqual(search(sample,{...base,platform:'ChatGPT',type:'Workflow',topic:'Writing'}),[sample[1]]);assert.equal(search(sample,{...base,platform:'ChatGPT',type:'Prompt'}).length,0);assert.equal(search(sample,base).length,2);assert.deepEqual(options(sample,'platform'),['ChatGPT','Microsoft Copilot'])});
+test('sort and URL roundtrip',()=>{assert.deepEqual(search(sample,{...base,sort:'added'}),[sample[1],sample[0]]);assert.deepEqual(search(sample,{...base,sort:'updated'}),sample);const s={...base,q:'Excel & café',platform:'Microsoft Copilot',sort:'az'};assert.deepEqual(readState(writeState(s)),s)});
