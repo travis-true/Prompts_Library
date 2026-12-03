@@ -603,6 +603,33 @@
     "short_description": "Turn a slide image into a restrained animation brief for Copilot, requesting an MP4 when supported and a precise PowerPoint animation plan otherwise."
   },
   {
+    "title": "Morning work dashboard — Microsoft 365 Copilot",
+    "type": "prompts",
+    "path": "prompts/morning-work-dashboard-microsoft-365-copilot.md",
+    "function": "Planning",
+    "purpose": "Build a read-only morning dashboard from Microsoft 365 work data, ranking priorities and surfacing commitments, meetings, focus time, and unresolved requests.",
+    "status": "Adapted",
+    "short_description": "Build a read-only morning dashboard from Microsoft 365 work data, ranking priorities and surfacing commitments, meetings, focus time, and unresolved requests."
+  },
+  {
+    "title": "Morning work dashboard — ChatGPT",
+    "type": "prompts",
+    "path": "prompts/morning-work-dashboard-chatgpt.md",
+    "function": "Planning",
+    "purpose": "Create an evidence-grounded daily work dashboard using authorized ChatGPT apps or supplied work records, with a downloadable HTML option and explicit coverage gaps.",
+    "status": "Adapted",
+    "short_description": "Create an evidence-grounded daily work dashboard using authorized ChatGPT apps or supplied work records, with a downloadable HTML option and explicit coverage gaps."
+  },
+  {
+    "title": "Morning work dashboard — Claude",
+    "type": "prompts",
+    "path": "prompts/morning-work-dashboard-claude.md",
+    "function": "Planning",
+    "purpose": "Produce a read-only daily work dashboard in Claude using approved connectors or supplied records, with an offline HTML artifact option and transparent evidence limitations.",
+    "status": "Adapted",
+    "short_description": "Produce a read-only daily work dashboard in Claude using approved connectors or supplied records, with an offline HTML artifact option and transparent evidence limitations."
+  },
+  {
     "title": "Context-Efficient Work Partner",
     "type": "skills",
     "path": "skills/context-efficient-work-partner/SKILL.md",

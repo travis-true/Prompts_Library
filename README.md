@@ -4,7 +4,7 @@ Practical workplace prompts, skills, workflows, and training resources by Travis
 
 | Collection | Resources | Use it for |
 | --- | ---: | --- |
-| [Prompts](prompts/README.md) | 72 | A focused task with a copy-ready prompt, input guide, example, and checks |
+| [Prompts](prompts/README.md) | 75 | A focused task with a copy-ready prompt, input guide, example, and checks |
 | [Skills](skills/README.md) | 46 | Reusable processes in readable `SKILL.md` folders |
 | [Workflows](workflows/README.md) | 7 | A sequence from intake through review and follow-through |
 | [Training resources](resources/README.md) | 7 | Adaptable checklists, worksheets, blueprints, and prompt packs |
@@ -52,6 +52,9 @@ Browse every entry below, or open a collection README for its focused list.
 
 | Resource | Description |
 | --- | --- |
+| [Morning work dashboard — Microsoft 365 Copilot](prompts/morning-work-dashboard-microsoft-365-copilot.md) | Build a read-only morning dashboard from Microsoft 365 work data, ranking priorities and surfacing commitments, meetings, focus time, and unresolved requests. |
+| [Morning work dashboard — ChatGPT](prompts/morning-work-dashboard-chatgpt.md) | Create an evidence-grounded daily work dashboard using authorized ChatGPT apps or supplied work records, with a downloadable HTML option and explicit coverage gaps. |
+| [Morning work dashboard — Claude](prompts/morning-work-dashboard-claude.md) | Produce a read-only daily work dashboard in Claude using approved connectors or supplied records, with an offline HTML artifact option and transparent evidence limitations. |
 | [Plan a 90-day content series](prompts/plan-a-90-day-content-series.md) | Build a realistic 90-day plan for workplace tips or professional videos, with a publishing schedule, a baseline, and measurable goals. |
 | [Script a short workplace video](prompts/script-a-short-workplace-video.md) | Write a concise video script that opens with a real work problem, demonstrates one action, and shows viewers how to verify success. |
 | [Storyboard a software demo](prompts/storyboard-a-software-demo.md) | Turn a verified script into a timed shot list with screen captures, readable overlays, and editing cues. |

@@ -4,6 +4,9 @@
 
 | Resource | Description |
 | --- | --- |
+| [Morning work dashboard — Microsoft 365 Copilot](morning-work-dashboard-microsoft-365-copilot.md) | Build a read-only morning dashboard from Microsoft 365 work data, ranking priorities and surfacing commitments, meetings, focus time, and unresolved requests. |
+| [Morning work dashboard — ChatGPT](morning-work-dashboard-chatgpt.md) | Create an evidence-grounded daily work dashboard using authorized ChatGPT apps or supplied work records, with a downloadable HTML option and explicit coverage gaps. |
+| [Morning work dashboard — Claude](morning-work-dashboard-claude.md) | Produce a read-only daily work dashboard in Claude using approved connectors or supplied records, with an offline HTML artifact option and transparent evidence limitations. |
 | [Plan a 90-day content series](plan-a-90-day-content-series.md) | Build a realistic 90-day plan for workplace tips or professional videos, with a publishing schedule, a baseline, and measurable goals. |
 | [Script a short workplace video](script-a-short-workplace-video.md) | Write a concise video script that opens with a real work problem, demonstrates one action, and shows viewers how to verify success. |
 | [Storyboard a software demo](storyboard-a-software-demo.md) | Turn a verified script into a timed shot list with screen captures, readable overlays, and editing cues. |
